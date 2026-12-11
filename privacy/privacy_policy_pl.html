@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Polityka prywatności aplikacji NMP Notes, notatnika z kalendarzem na Androida." />
+  <title>Polityka prywatności - NMP Notes</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #ffffff;
+      color: #333333;
+      margin: 0;
+      padding: 0;
+    }
+    .content_document {
+      padding: 24px;
+      max-width: 800px;
+      margin: 0 auto;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    h1 {
+      font-size: 24px;
+      margin-bottom: 12px;
+      color: #111111;
+    }
+    h2 {
+      font-size: 18px;
+      margin-top: 28px;
+      margin-bottom: 12px;
+      color: #222222;
+      border-bottom: 1px solid #eeeeee;
+      padding-bottom: 6px;
+    }
+    h3 {
+      font-size: 15px;
+      margin-top: 20px;
+      margin-bottom: 6px;
+      color: #222222;
+    }
+    hr {
+      margin: 24px 0;
+      border: 0;
+      border-top: 1px solid #dddddd;
+      opacity: 0.5;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    strong {
+      color: #000000;
+    }
+    ul {
+      padding-left: 22px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    code {
+      font-size: 13px;
+      background-color: #f3f3f3;
+      padding: 1px 4px;
+      border-radius: 3px;
+      word-break: break-word;
+    }
+    td code {
+      white-space: nowrap;
+      word-break: normal;
+    }
+    .summary {
+      background-color: #f5f8ff;
+      border: 1px solid #dbe5fb;
+      border-radius: 8px;
+      padding: 4px 18px 8px;
+      margin: 16px 0;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      margin: 12px 0;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid #e2e2e2;
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background-color: #f6f6f6;
+      color: #111111;
+    }
+    @media (max-width: 600px) {
+      .content_document {
+        padding: 16px;
+      }
+      .table-wrap {
+        overflow-x: visible;
+      }
+      thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+      }
+      table, tbody, tr, td {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+      }
+      tr {
+        border: 1px solid #e2e2e2;
+        border-radius: 6px;
+        margin-bottom: 10px;
+      }
+      td {
+        border: 0;
+        border-bottom: 1px solid #eeeeee;
+        padding: 6px 10px;
+      }
+      td:last-child {
+        border-bottom: 0;
+      }
+      td::before {
+        content: attr(data-label);
+        display: block;
+        font-size: 12px;
+        font-weight: 600;
+        color: #666666;
+        margin-bottom: 2px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="content_document">
+
+  <h1>Polityka prywatności aplikacji NMP Notes</h1>
+  <p><strong>Data wejścia w&nbsp;życie:</strong> 10 grudnia 2026 r.</p>
+  
+  <p><strong>Aplikacja:</strong> NMP Notes na Androida (nazwa pakietu: npm.noticer)</p>
+  <p><strong>Deweloper:</strong> Karol Adamski (zob. <a href="#contact">sekcja 13</a>)</p>
+  <hr />
+
+  <div class="summary">
+    <p><strong>W&nbsp;skrócie</strong></p>
+    <ul>
+      <li>NMP Notes nie ma kont użytkowników, a&nbsp;deweloper nie prowadzi serwera, na którym przechowywane byłyby Twoje notatki.</li>
+      <li>Notatki, załączniki i&nbsp;ustawienia są przechowywane na Twoim telefonie. Opuszczają go na Twoje polecenie: przy zapisie lub udostępnieniu pliku, tworzeniu kopii zapasowej (także opcjonalnej kopii na Twoim Dysku Google), eksporcie wydarzeń do kalendarza telefonu i&nbsp;dyktowaniu (obsługuje je usługa rozpoznawania mowy w&nbsp;telefonie).</li>
+      <li>Baza danych w&nbsp;telefonie nie jest domyślnie szyfrowana. Hasłem można zabezpieczyć lokalny plik ZIP z&nbsp;kopią zapasową; kopia na Dysku Google nie ma hasła.</li>
+      <li>Haseł, wzorów ani haseł do kopii zapasowych nie da się odzyskać, a&nbsp;za własne kopie zapasowe i&nbsp;zabezpieczenie urządzenia odpowiada użytkownik.</li>
+    </ul>
+    <p>To podsumowanie ma charakter pomocniczy. Obowiązuje pełna treść polityki poniżej.</p>
+  </div>
+
+  <h2 id="scope">1. Zakres polityki i&nbsp;podmiot odpowiedzialny</h2>
+  <p>
+    Niniejsza Polityka prywatności wyjaśnia, w&nbsp;jaki sposób aplikacja na Androida <strong>NMP Notes</strong> („Aplikacja”) przetwarza
+    informacje. Dotyczy tej Aplikacji. Nie dotyczy aplikacji ani usług podmiotów trzecich, z&nbsp;których możesz korzystać razem
+    z&nbsp;Aplikacją, takich jak usługi Google, kalendarz telefonu czy aplikacje do przechowywania plików w&nbsp;chmurze (zob. sekcja 4).
+  </p>
+  <p>
+    NMP Notes działa lokalnie: notatki, załączniki i&nbsp;wpisy kalendarza powstają i&nbsp;są przechowywane na urządzeniu użytkownika. Deweloper
+    nie prowadzi serwera, który przechowywałby lub synchronizował te dane, a&nbsp;Aplikacja nie ma kont użytkowników. Deweloper nie ma
+    dostępu do danych przechowywanych na urządzeniu użytkownika i&nbsp;nie jest ich administratorem. Ich przetwarzanie odbywa się lokalnie,
+    na urządzeniu użytkownika i&nbsp;z&nbsp;jego inicjatywy.
+  </p>
+  <p>
+    Dane osobowe, które użytkownik sam przekaże deweloperowi, na przykład w&nbsp;wiadomości e-mail, przetwarza Karol Adamski jako
+    administrator (zob. sekcje 9 i&nbsp;13).
+  </p>
+
+  <h2 id="data-on-device">2. Informacje przechowywane na urządzeniu</h2>
+  <p>Aplikacja przechowuje na urządzeniu użytkownika następujące informacje.</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Dane</th>
+          <th scope="col">Gdzie są przechowywane</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-label="Dane">Notatki, listy zadań, foldery, wydarzenia kalendarza, przypomnienia i&nbsp;powiązania między nimi</td>
+          <td data-label="Gdzie są przechowywane">Baza SQLite w&nbsp;prywatnej pamięci Aplikacji; domyślnie bez szyfrowania (zob. sekcja 3)</td>
+        </tr>
+        <tr>
+          <td data-label="Dane">Załączniki (zdjęcia, nagrania głosowe, wideo, pliki PDF, dokumenty) i&nbsp;własne obrazy tła</td>
+          <td data-label="Gdzie są przechowywane">Prywatna pamięć Aplikacji; bez osobnego szyfrowania</td>
+        </tr>
+        <tr>
+          <td data-label="Dane">Zabezpieczenia notatek (hasła i&nbsp;wzory)</td>
+          <td data-label="Gdzie są przechowywane">W&nbsp;bazie danych jako jednokierunkowy skrót; samo hasło ani wzór nie są zapisywane</td>
+        </tr>
+        <tr>
+          <td data-label="Dane">Ustawienia oraz, jeśli korzystasz z&nbsp;kopii na Dysku Google, adres e-mail połączonego konta i&nbsp;informacja o&nbsp;ostatniej kopii</td>
+          <td data-label="Gdzie są przechowywane">Prywatna pamięć Aplikacji</td>
+        </tr>
+        <tr>
+          <td data-label="Dane">Treść wyświetlana przez widżety (notatki, listy zadań, kalendarz miesiąca)</td>
+          <td data-label="Gdzie są przechowywane">Prywatne ustawienia Aplikacji; bez szyfrowania</td>
+        </tr>
+        <tr>
+          <td data-label="Dane">Tymczasowa kopia pliku PDF otwartego z&nbsp;innej aplikacji</td>
+          <td data-label="Gdzie są przechowywane">Pamięć podręczna (cache) Aplikacji</td>
+        </tr>
+        <tr>
+          <td data-label="Dane">Wydarzenia z&nbsp;kalendarza telefonu (jeśli włączysz import)</td>
+          <td data-label="Gdzie są przechowywane">Nie są kopiowane do bazy Aplikacji; są odczytywane z&nbsp;kalendarza telefonu na czas wyświetlania</td>
+        </tr>
+        <tr>
+          <td data-label="Dane">Podyktowana mowa</td>
+          <td data-label="Gdzie są przechowywane">Aplikacja nie zapisuje dźwięku; otrzymuje rozpoznany tekst</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    Dane opuszczają telefon na polecenie użytkownika, w&nbsp;sytuacjach opisanych w&nbsp;sekcjach 4 i&nbsp;5. Kopia zapasowa obejmuje pliki wskazane
+    w&nbsp;sekcji 4.1, w&nbsp;tym bazę danych wraz ze skrótami haseł i&nbsp;wzorów. Pozostałe dane z&nbsp;tabeli, na przykład ustawienia, trafiają do kopii
+    tylko wtedy, gdy znajdują się w&nbsp;plikach objętych kopią.
+  </p>
+  <p>
+    Wbudowana w&nbsp;Androida kopia automatyczna (Auto Backup) jest dla Aplikacji wyłączona, więc system nie kopiuje danych Aplikacji
+    do kopii zapasowej konta Google.
+  </p>
+
+  <h2 id="passwords-encryption">3. Hasła, wzory i&nbsp;szyfrowanie</h2>
+  <ul>
+    <li>
+      <strong>Blokowanie notatek.</strong> Pojedyncze notatki (także listy zadań) można zablokować hasłem tekstowym lub wzorem. Aplikacja zapisuje na
+      urządzeniu jednokierunkowy skrót hasła lub wzoru; samo hasło ani wzór nie są zapisywane, a&nbsp;deweloper nie ma do nich dostępu.
+    </li>
+    <li>
+      <strong>Co blokada robi, a&nbsp;czego nie robi.</strong> Blokada kontroluje dostęp do notatki w&nbsp;Aplikacji i&nbsp;ukrywa podgląd jej treści
+      na listach, w&nbsp;widżecie oraz w&nbsp;powiadomieniach i&nbsp;wpisach kalendarza. Nie szyfruje notatki osobnym kluczem. Krótki wzór chroni słabiej niż długie hasło. Wyszukiwanie zablokowanej notatki obejmuje tylko jej tytuł.
+    </li>
+    <li>
+      <strong>Szyfrowanie.</strong> Aplikacja nie szyfruje domyślnie lokalnej bazy danych ani załączników, ponieważ nie ma funkcji
+      odzyskiwania haseł, a&nbsp;po utracie hasła zaszyfrowanych danych nie dałoby się odzyskać. Dane są przechowywane w&nbsp;prywatnej pamięci
+      Aplikacji i&nbsp;podlegają mechanizmom ochrony Androida, których dostępność i&nbsp;skuteczność zależą od urządzenia i&nbsp;jego ustawień
+      (na przykład blokady ekranu). Żaden sposób przechowywania danych nie jest całkowicie bezpieczny. Obecnie Aplikacja oferuje szyfrowanie jako opcję dla lokalnego pliku ZIP z&nbsp;kopią zapasową,
+      który użytkownik zapisuje w&nbsp;wybranym przez siebie miejscu (zob. sekcja 4.1) i&nbsp;może zabezpieczyć własnym hasłem (AES-256). Kopia na Dysku Google nie jest chroniona hasłem (zob. sekcja 5).
+      Za zabezpieczenie urządzenia i&nbsp;kopii zapasowych odpowiada użytkownik (zob. sekcja 11).
+    </li>
+    <li>
+      <strong>Brak odzyskiwania.</strong> Aplikacja nie ma funkcji odzyskiwania haseł ani wzorów, a&nbsp;deweloper ich nie zna i&nbsp;nie może
+      ich zresetować. Hasło do kopii zapasowej nie jest zapisywane ani przesyłane, więc nie da się go odzyskać, a&nbsp;kopii zabezpieczonej
+      hasłem nie można bez niego przywrócić. Ustawienie hasła jest wyborem i&nbsp;odpowiedzialnością użytkownika (zob. sekcja 11).
+    </li>
+  </ul>
+
+  <h2 id="data-leaving-device">4. Dane opuszczające urządzenie na Twoje polecenie</h2>
+  <p>
+    Dane opuszczają urządzenie w&nbsp;wyniku działania użytkownika, w&nbsp;sytuacjach opisanych poniżej. Deweloper nie ma do nich dostępu.
+  </p>
+
+  <h3>4.1 Lokalna kopia zapasowa (plik ZIP)</h3>
+  <p>
+    Kopię zapasową tworzysz ręcznie. Aplikacja buduje na urządzeniu plik ZIP z&nbsp;bazą danych, załącznikami notatek i&nbsp;Twoimi własnymi
+    obrazami tła. Możesz zabezpieczyć go hasłem: wtedy zawartość pliku jest szyfrowana algorytmem AES-256, a&nbsp;nazwy plików w&nbsp;archiwum
+    pozostają widoczne. Bez hasła zawartość pliku, w&nbsp;tym baza danych i&nbsp;załączniki, nie jest szyfrowana. Hasło do kopii nie jest
+    zapisywane ani przesyłane, więc nie da się go odzyskać, a&nbsp;bez niego kopii nie można przywrócić.
+  </p>
+  <p>
+    Miejsce zapisu wybierasz w&nbsp;systemowym oknie wyboru pliku: pamięć telefonu, karta SD albo aplikacja chmurowa widoczna w&nbsp;tym oknie
+    (na przykład Dysk Google, OneDrive lub Dropbox). To, co dzieje się z&nbsp;plikiem później, zależy od Androida i&nbsp;wybranego dostawcy
+    i&nbsp;podlega ich warunkom. Deweloper nie ma dostępu do plików kopii zapasowej.
+  </p>
+
+  <h3>4.2 Kopia na Twoim Dysku Google</h3>
+  <p>Ta opcjonalna funkcja jest opisana w&nbsp;sekcji 5.</p>
+
+  <h3>4.3 Kalendarz telefonu (opcjonalnie)</h3>
+  <p>
+    <strong>Import.</strong> Po włączeniu importu Aplikacja odczytuje wydarzenia z&nbsp;kalendarzy w&nbsp;telefonie (także z&nbsp;zsynchronizowanych
+    kont Google) na czas ich wyświetlania i&nbsp;nie kopiuje ich do własnej bazy danych. Jeśli kalendarz na to pozwala, edycja lub usunięcie
+    takiego wydarzenia w&nbsp;Aplikacji zmienia je w&nbsp;kalendarzu telefonu.
+  </p>
+  <p>
+    <strong>Eksport.</strong> Po włączeniu eksportu wydarzenia i&nbsp;przypomnienia z&nbsp;Aplikacji są kopiowane do domyślnego kalendarza
+    telefonu i&nbsp;aktualizowane po każdej zmianie. Jeśli ten kalendarz należy do konta online (na przykład Google), wpisy synchronizuje
+    Android lub dostawca kalendarza, a&nbsp;nie Aplikacja.
+  </p>
+
+  <h3>4.4 Dyktowanie głosowe i&nbsp;nagrania</h3>
+  <p>
+    <strong>Dyktowanie.</strong> Korzysta z&nbsp;usługi rozpoznawania mowy wybranej na urządzeniu (zwykle Google), która może przetwarzać
+    dźwięk na swoich serwerach zgodnie z&nbsp;własną polityką prywatności. Aplikacja nie zapisuje dźwięku; otrzymuje rozpoznany tekst.
+  </p>
+  <p>
+    <strong>Nagrania głosowe.</strong> Nagrania wykonane w&nbsp;notatce są przechowywane jako załączniki w&nbsp;prywatnej pamięci Aplikacji
+    i&nbsp;trafiają do kopii zapasowych.
+  </p>
+
+  <h3>4.5 Udostępnianie, zapisywanie i&nbsp;otwieranie plików</h3>
+  <p>
+    Gdy udostępniasz plik, zapisujesz jego kopię lub otwierasz załącznik w&nbsp;innej aplikacji, plik trafia do Androida albo wybranej przez
+    Ciebie aplikacji i&nbsp;od tej chwili obowiązuje polityka odbiorcy. Pliki PDF otwarte z&nbsp;menu „Otwórz za pomocą” Aplikacja edytuje na
+    tymczasowej kopii w&nbsp;pamięci podręcznej i&nbsp;po zapisaniu zwraca plik aplikacji źródłowej. Rysunki są zapisywane w&nbsp;PDF jako adnotacje,
+    więc widzi je każdy, kto otrzyma plik.
+  </p>
+
+  <h3>4.6 Zdjęcia, wideo i&nbsp;pliki</h3>
+  <p>
+    Zdjęcia i&nbsp;wideo robi systemowa aplikacja aparatu, a&nbsp;istniejące pliki wybierasz w&nbsp;systemowym oknie wyboru pliku. Dodany załącznik
+    jest kopiowany do prywatnej pamięci Aplikacji i&nbsp;pozostaje dostępny, nawet jeśli usuniesz oryginał.
+  </p>
+
+  <h3>4.7 Widżety na ekranie głównym</h3>
+  <p>
+    Widżet pokazuje na ekranie głównym fragment notatki, listę zadań lub kalendarz miesiąca, dlatego Aplikacja zapisuje w&nbsp;swoich
+    prywatnych ustawieniach, bez szyfrowania, kopię wyświetlanej treści (na przykład tytuł, datę, fragment treści, pozycje listy,
+    pierwszą grafikę lub wydarzenia). Każdy, kto widzi ekran główny, może przeczytać to, co pokazuje widżet; dla notatki zablokowanej
+    widżet pokazuje tytuł i&nbsp;informację o&nbsp;blokadzie. Aby przestać pokazywać te dane, usuń widżet.
+  </p>
+
+  <h3>4.8 Powiadomienia</h3>
+  <p>
+    Przypomnienia i&nbsp;alarmy są planowane i&nbsp;wyświetlane lokalnie na urządzeniu. Powiadomienie może pokazywać tytuł przypomnienia lub
+    wydarzenia, a&nbsp;jego widoczność na ekranie blokady zależy od ustawień Androida.
+  </p>
+
+  <h3>4.9 Usługi podmiotów trzecich</h3>
+  <p>
+    Niektóre funkcje korzystają z&nbsp;usług, których deweloper nie prowadzi: Google Play i&nbsp;usług Google Play (instalacja oraz logowanie do
+    Google), Dysku Google (opcjonalna kopia zapasowa), usługi rozpoznawania mowy w&nbsp;telefonie, dostawców kalendarzy i&nbsp;kont w&nbsp;telefonie
+    oraz chmury lub innych aplikacji wybranych przy zapisywaniu lub udostępnianiu plików. Przetwarzają one informacje na własnych
+    warunkach, na przykład według <a href="https://policies.google.com/privacy?hl=pl">Polityki prywatności Google</a>, a&nbsp;deweloper
+    nie ma nad nimi kontroli.
+  </p>
+
+  <h2 id="google-drive">5. Kopia zapasowa na Dysku Google (opcjonalnie): dane użytkownika Google</h2>
+  <p>
+    Możesz połączyć konto Google, aby przechowywać kopie zapasowe na własnym Dysku Google. Funkcja jest wyłączona, dopóki nie
+    połączysz konta w&nbsp;Aplikacji.
+  </p>
+  <ul>
+    <li>
+      <strong>Logowanie i&nbsp;zakres dostępu.</strong> Logowanie i&nbsp;zgodę obsługują usługi Google Play; Aplikacja nie widzi hasła do Twojego
+      konta Google. Do obsługi Dysku Aplikacja prosi wyłącznie o&nbsp;zakres <code>drive.appdata</code>, który daje dostęp do jej własnego,
+      ukrytego folderu danych aplikacji; Aplikacja nie widzi innych plików na Twoim Dysku. Logowanie Google służy osobno do pokazania,
+      które konto jest podłączone (adres e-mail).
+    </li>
+    <li>
+      <strong>Dane Google, które pobiera Aplikacja.</strong> Adres e-mail połączonego konta, który Aplikacja zapisuje na telefonie, aby
+      pokazać, które konto jest połączone, oraz lista własnych plików kopii zapasowej Aplikacji (nazwa, rozmiar i&nbsp;data).
+    </li>
+    <li>
+      <strong>Do czego służą dane.</strong> Aplikacja wysyła kopię zapasową, wyświetla listę kopii, pobiera wybraną kopię, usuwa starsze
+      (zachowuje ograniczoną liczbę najnowszych) i&nbsp;cofa dostęp po odłączeniu konta. Dane są używane do tworzenia
+      i&nbsp;przywracania kopii na Twoje polecenie oraz do pokazania, które konto jest połączone. Deweloper nie wykorzystuje ich do reklam
+      ani profilowania, nie sprzedaje ich i&nbsp;nie przekazuje ich dalej.
+    </li>
+    <li>
+      <strong>Jak przepływają dane.</strong> Pliki trafiają z&nbsp;telefonu na serwery Google (i&nbsp;z&nbsp;powrotem) przez szyfrowane połączenie
+      HTTPS, z&nbsp;pominięciem serwerów dewelopera. Deweloper nie ma dostępu do kopii ani do danych logowania Google.
+    </li>
+    <li>
+      <strong>Zawartość kopii na Dysku.</strong> Plik bazy danych i&nbsp;załączniki wszystkich notatek w&nbsp;pliku ZIP, który nie jest chroniony
+      hasłem. Zawartość kopii nie jest więc szyfrowana przez Aplikację; chronią ją zabezpieczenia konta Google i&nbsp;zasady usługi Google.
+      Folder jest ukryty: nie widać go wśród zwykłych plików na Dysku, a&nbsp;dostęp do niego ma Aplikacja.
+    </li>
+    <li>
+      <strong>Usuwanie kopii i&nbsp;cofanie dostępu.</strong> Odłączenie konta w&nbsp;Aplikacji cofa jej dostęp i&nbsp;usuwa zapamiętany adres e-mail
+      z&nbsp;telefonu, ale nie usuwa kopii zapisanych już na Dysku (podobnie jak odinstalowanie Aplikacji). Kopie możesz usunąć w&nbsp;ustawieniach
+      Dysku Google: Ustawienia → Zarządzaj aplikacjami → NMP Notes → Usuń ukryte dane aplikacji (nazwy opcji mogą się zmieniać). Dostęp
+      Aplikacji możesz też cofnąć w&nbsp;ustawieniach konta Google.
+    </li>
+  </ul>
+  <p>
+    Wykorzystanie i&nbsp;przekazywanie przez NMP Notes do innych aplikacji informacji otrzymanych z&nbsp;interfejsów API Google będzie zgodne
+    z <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+    w&nbsp;tym z&nbsp;wymogami Limited Use.
+  </p>
+
+  <h2 id="permissions">6. Uprawnienia Androida</h2>
+  <p>
+    Aplikacja prosi o&nbsp;uprawnienia dopiero przy funkcji, która ich potrzebuje: mikrofon przy dyktowaniu i&nbsp;nagraniu, powiadomienia
+    i&nbsp;alarmy o&nbsp;ustalonej godzinie, kalendarz telefonu dopiero po włączeniu importu lub eksportu, internet przy kopii na Dysku Google.
+    Aktualną listę widać w&nbsp;karcie aplikacji w&nbsp;Google Play i&nbsp;w&nbsp;ustawieniach Androida.
+  </p>
+  <p>
+    Poza uprawnieniami Aplikacja może otwierać pliki PDF z&nbsp;menu „Otwórz za pomocą” (zob. sekcja 4.5) i&nbsp;współpracować z&nbsp;systemową
+    usługą rozpoznawania mowy (zob. sekcja 4.4).
+  </p>
+
+  <h2 id="advertising-analytics">7. Reklamy i&nbsp;analityka</h2>
+  <ul>
+    <li>
+      <strong>Obecna wersja.</strong> Aplikacja nie zawiera reklam ani własnych narzędzi analitycznych lub raportowania błędów i&nbsp;nie
+      używa identyfikatora reklamowego. Nie wymaga konta.
+    </li>
+    <li>
+      <strong>Internet i&nbsp;dane diagnostyczne.</strong> Własne połączenie Aplikacji z&nbsp;internetem służy kopii zapasowej na Dysku Google.
+      Google Play może otrzymywać podstawowe dane o&nbsp;awariach na zasadach Google, a&nbsp;dyktowanie, kalendarz telefonu i&nbsp;chmura wskazana
+      przez użytkownika działają u&nbsp;swoich dostawców (zob. sekcja 4.9).
+    </li>
+    <li>
+      <strong>Brak sprzedaży danych.</strong> Deweloper nie sprzedaje Twoich danych osobowych i&nbsp;nie udostępnia ich na potrzeby reklamy
+      behawioralnej opartej na danych z&nbsp;różnych kontekstów (cross-context behavioral advertising), w&nbsp;rozumieniu przepisów prawa
+      kalifornijskiego.
+    </li>
+  </ul>
+
+  <h2 id="retention-deletion">8. Przechowywanie i&nbsp;usuwanie danych</h2>
+  <ul>
+    <li>
+      <strong>Usuwanie w&nbsp;Aplikacji.</strong> Notatki, listy, wydarzenia i&nbsp;załączniki możesz usunąć w&nbsp;Aplikacji w&nbsp;dowolnym momencie.
+      Usunięte notatki trafiają do kosza; usunięcie z&nbsp;kosza kasuje je trwale razem z&nbsp;załącznikami.
+    </li>
+    <li>
+      <strong>Odinstalowanie.</strong> Odinstalowanie Aplikacji lub wyczyszczenie jej pamięci w&nbsp;ustawieniach Androida usuwa dane
+      przechowywane przez Aplikację na telefonie.
+    </li>
+    <li>
+      <strong>Co pozostaje.</strong> Odinstalowanie nie usuwa plików kopii zapasowej zapisanych w&nbsp;innych miejscach (pamięć telefonu, karta
+      SD, chmura), kopii na Dysku Google (zob. sekcja 5), plików udostępnionych lub zapisanych w&nbsp;innych aplikacjach ani wydarzeń
+      wyeksportowanych do kalendarza telefonu. Pozostają one pod Twoją kontrolą; jeśli nie są już potrzebne, usuń je samodzielnie.
+    </li>
+  </ul>
+
+  <h2 id="rights">9. Twoje prawa, przekazywanie danych za granicę i&nbsp;podstawa prawna</h2>
+  <ul>
+    <li>
+      <strong>Dane na Twoim urządzeniu.</strong> Deweloper nie ma do nich dostępu i&nbsp;nie jest ich administratorem, więc zarządzasz nimi
+      bezpośrednio: możesz je przeglądać, edytować, zapisywać w&nbsp;kopii zapasowej i&nbsp;usuwać w&nbsp;Aplikacji, a&nbsp;wszystkie naraz usunąć,
+      czyszcząc pamięć Aplikacji lub ją odinstalowując. Przetwarzanie na Twoim urządzeniu odbywa się dlatego, że korzystasz z&nbsp;funkcji
+      Aplikacji.
+    </li>
+    <li>
+      <strong>Wiadomości wysyłane do dewelopera.</strong> Jeśli skontaktujesz się z&nbsp;deweloperem, przetworzy on Twój adres e-mail i&nbsp;treść
+      wiadomości, aby Ci odpowiedzieć; administratorem tych danych jest Karol Adamski (zob. sekcja 13). Podstawą prawną jest prawnie
+      uzasadniony interes dewelopera polegający na obsłudze zapytań (art. 6 ust. 1 lit. f RODO) albo, gdy prosisz o&nbsp;coś w&nbsp;związku
+      z&nbsp;korzystaniem z&nbsp;Aplikacji, podjęcie działań na Twoje żądanie (art. 6 ust. 1 lit. b RODO). Wiadomości są przechowywane tak długo,
+      jak potrzeba do obsługi zgłoszenia i&nbsp;obrony przed ewentualnymi roszczeniami, a&nbsp;następnie usuwane. Obsługuje je dostawca poczty
+      (Google Gmail); nie są wykorzystywane do reklamy ani profilowania i&nbsp;nie są sprzedawane. Nie zamieszczaj w&nbsp;wiadomości notatek,
+      haseł ani innych wrażliwych informacji, chyba że jest to konieczne do rozwiązania problemu.
+    </li>
+    <li>
+      <strong>Twoje prawa.</strong> W&nbsp;zależności od miejsca zamieszkania możesz mieć prawo dostępu do danych osobowych, które deweloper
+      o&nbsp;Tobie przetwarza, ich sprostowania, usunięcia, ograniczenia przetwarzania i&nbsp;przenoszenia oraz sprzeciwu wobec przetwarzania,
+      a&nbsp;także prawo cofnięcia zgody, jeśli przetwarzanie się na niej opiera. Skontaktuj się z&nbsp;deweloperem, korzystając z&nbsp;danych
+      w&nbsp;sekcji 13; odpowie w&nbsp;terminie wymaganym przez prawo (w&nbsp;Unii Europejskiej co do zasady w&nbsp;ciągu miesiąca). Możesz też wnieść
+      skargę do organu ochrony danych, w&nbsp;Polsce do Prezesa Urzędu Ochrony Danych Osobowych (UODO,
+      <a href="https://uodo.gov.pl">uodo.gov.pl</a>), albo do organu w&nbsp;kraju, w&nbsp;którym mieszkasz lub pracujesz.
+    </li>
+    <li>
+      <strong>Przekazywanie danych za granicę.</strong> Deweloper nie ma dostępu do Twoich notatek, więc ich nie przekazuje. Jeśli umieścisz
+      kopię zapasową na Dysku Google lub w&nbsp;innej usłudze chmurowej, dostawca może ją przechowywać i&nbsp;przetwarzać w&nbsp;innych krajach, także
+      poza Europejskim Obszarem Gospodarczym, na własnych warunkach i&nbsp;z&nbsp;własnymi zabezpieczeniami.
+    </li>
+    <li>
+      <strong>Obowiązujące przepisy.</strong> Niniejsza Polityka uwzględnia przepisy o&nbsp;ochronie danych, takie jak RODO, brytyjskie RODO
+      (UK GDPR), CCPA/CPRA i&nbsp;LGPD, w&nbsp;zakresie, w&nbsp;jakim mają zastosowanie do działalności dewelopera.
+    </li>
+  </ul>
+
+  <h2 id="children">10. Prywatność dzieci</h2>
+  <p>
+    NMP Notes nie jest skierowana do dzieci poniżej 13. roku życia, a&nbsp;tam, gdzie prawo przewiduje wyższy wiek zgody w&nbsp;usługach
+    cyfrowych, nie jest przeznaczona dla użytkowników poniżej tego wieku bez zgody rodzica lub opiekuna. Aplikacja nie ma kont,
+    a&nbsp;deweloper nie ma dostępu do treści użytkowników, więc nie zbiera świadomie danych osobowych dzieci. Jeśli uważasz, że dziecko
+    wysłało deweloperowi dane osobowe e-mailem, skontaktuj się z&nbsp;nim, aby można je było usunąć.
+  </p>
+
+  <h2 id="responsibilities">11. Twoja odpowiedzialność, zastrzeżenia i&nbsp;ograniczenie odpowiedzialności</h2>
+  <p>
+    Korzystanie z&nbsp;Aplikacji podlega także jej regulaminowi. Poniższe postanowienia obowiązują w&nbsp;zakresie dozwolonym przez prawo i&nbsp;nie zastępują regulaminu.
+  </p>
+  <ul>
+    <li>
+      <strong>Kopie zapasowe i&nbsp;utrata danych.</strong> Aplikacja nie tworzy kopii zapasowych automatycznie. Dane mogą zostać utracone,
+      jeśli użytkownik odinstaluje Aplikację, wyczyści jej pamięć, zresetuje lub zgubi urządzenie albo gdy urządzenie ulegnie awarii.
+      Użytkownik powinien regularnie tworzyć kopie zapasowe, przechowywać je w&nbsp;bezpiecznym miejscu i&nbsp;sprawdzać, czy da się je przywrócić.
+      Kopia może się nie udać lub być nieczytelna (na przykład z&nbsp;powodu uszkodzonego pliku, błędnego hasła, braku miejsca lub problemu
+      z&nbsp;siecią), a&nbsp;jej przywrócenie może zmienić lub usunąć bieżące dane.
+      Deweloper nie odpowiada za skutki czynności, które użytkownik wykonuje sam: usunięcia notatek, list, wydarzeń lub załączników,
+      opróżnienia kosza, wyczyszczenia pamięci Aplikacji, odinstalowania Aplikacji albo przywrócenia kopii zapasowej.
+    </li>
+    <li>
+      <strong>Hasła.</strong> Haseł, wzorów i&nbsp;haseł do kopii zapasowych nie da się odzyskać. Użytkownik odpowiada za ich zapamiętanie
+      i&nbsp;za skutki ich utraty.
+    </li>
+    <li>
+      <strong>Bezpieczeństwo urządzenia i&nbsp;konta.</strong> Użytkownik odpowiada za zabezpieczenie swojego urządzenia oraz konta Google,
+      na którym przechowuje kopie zapasowe (blokada ekranu, aktualizacje Androida, aplikacje z&nbsp;zaufanych źródeł, urządzenie bez
+      uprawnień root). Ponieważ dane Aplikacji nie są domyślnie szyfrowane (zob. sekcja 3), każdy, kto może odblokować urządzenie
+      użytkownika lub uzyskać do niego pełny dostęp, może mieć możliwość odczytania notatek, załączników, treści widżetów i&nbsp;kopii
+      zapasowych.
+    </li>
+    <li>
+      <strong>Przypomnienia i&nbsp;alarmy.</strong> Powiadomienia i&nbsp;alarmy zależą od Androida, ustawień oszczędzania energii producenta
+      urządzenia, uprawnień, trybu Nie przeszkadzać, zegara urządzenia i&nbsp;tego, czy urządzenie jest włączone, więc mogą się opóźnić lub
+      nie zostać wyświetlone. Nie należy polegać na Aplikacji jako jedynym sposobie przypominania o&nbsp;sprawach pilnych, związanych
+      z&nbsp;bezpieczeństwem lub zdrowiem, takich jak przyjmowanie leków.
+    </li>
+    <li>
+      <strong>Podmioty trzecie.</strong> Deweloper nie odpowiada za dostępność, bezpieczeństwo ani praktyki prywatności usług
+      i&nbsp;aplikacji podmiotów trzecich, z&nbsp;których korzystasz razem z&nbsp;Aplikacją (zob. sekcja 4.9).
+    </li>
+    <li>
+      <strong>Brak gwarancji i&nbsp;ograniczenie odpowiedzialności.</strong> W&nbsp;maksymalnym zakresie dozwolonym przez obowiązujące prawo
+      Aplikacja jest udostępniana bezpłatnie, w&nbsp;stanie, w&nbsp;jakim jest („as is”) i&nbsp;w&nbsp;miarę dostępności, bez gwarancji jakiegokolwiek
+      rodzaju, a&nbsp;deweloper nie odpowiada za utratę danych, utratę dostępu do chronionych notatek lub kopii zapasowych, pominięte lub
+      spóźnione przypomnienia ani za jakiekolwiek szkody pośrednie lub następcze wynikające z&nbsp;korzystania z&nbsp;Aplikacji. Żadne
+      postanowienie niniejszej Polityki nie wyłącza ani nie ogranicza odpowiedzialności, której zgodnie z&nbsp;prawem nie można wyłączyć ani
+      ograniczyć, na przykład odpowiedzialności za szkodę wyrządzoną umyślnie, za rażące niedbalstwo lub za szkodę na osobie, ani praw
+      przysługujących Ci ustawowo jako konsumentowi.
+    </li>
+    <li>
+      <strong>Prawo właściwe.</strong> Niniejsza Polityka oraz wszelkie spory z&nbsp;niej wynikające podlegają prawu polskiemu. Nie pozbawia to
+      Ciebie, jako konsumenta, ochrony przyznanej przez bezwzględnie obowiązujące przepisy prawa kraju, w&nbsp;którym mieszkasz, ani prawa do
+      wszczęcia postępowania przed sądami tego kraju.
+    </li>
+  </ul>
+
+  <h2 id="changes">12. Zmiany niniejszej Polityki</h2>
+  <p>
+    Deweloper może aktualizować niniejszą Politykę, na przykład gdy Aplikacja zyska nowe funkcje lub zmieni się prawo. Aktualny tekst
+    jest publikowany pod adresem, pod którym go czytasz, z&nbsp;datą wejścia w&nbsp;życie na górze strony, a&nbsp;Aplikacja może poprosić
+    o&nbsp;zapoznanie się ze zmienioną Polityką i&nbsp;jej zaakceptowanie. Jeśli zmieni się sposób, w&nbsp;jaki Aplikacja przetwarza dane, Polityka
+    zostanie odpowiednio zaktualizowana.
+  </p>
+
+  <h2 id="contact">13. Kontakt</h2>
+  <p>
+    Jeśli masz pytania dotyczące niniejszej Polityki prywatności lub chcesz skorzystać ze swoich praw w&nbsp;odniesieniu do danych,
+    które przetwarza deweloper, skontaktuj się:
+  </p>
+  <p>
+    <strong>Karol Adamski</strong><br />
+    ul. Pułaskiego 7/2<br />
+    87-100 Toruń<br />
+    Polska<br />
+    E-mail:
+    <a href="mailto:npm.providence.office@gmail.com">
+      npm.providence.office@gmail.com
+    </a>
+  </p>
+
+</div>
+
+</body>
+</html>
