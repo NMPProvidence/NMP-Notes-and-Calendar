@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Regulamin aplikacji NMP Notes, notatnika z kalendarzem na Androida." />
+  <title>Regulamin – NMP Notes</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #ffffff;
+      color: #333333;
+      margin: 0;
+      padding: 0;
+    }
+    .content_document {
+      padding: 24px;
+      max-width: 800px;
+      margin: 0 auto;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    h1 {
+      font-size: 24px;
+      margin-bottom: 12px;
+      color: #111111;
+    }
+    h2 {
+      font-size: 18px;
+      margin-top: 28px;
+      margin-bottom: 12px;
+      color: #222222;
+      border-bottom: 1px solid #eeeeee;
+      padding-bottom: 6px;
+    }
+    h3 {
+      font-size: 15px;
+      margin-top: 20px;
+      margin-bottom: 6px;
+      color: #222222;
+    }
+    hr {
+      margin: 24px 0;
+      border: 0;
+      border-top: 1px solid #dddddd;
+      opacity: 0.5;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    strong {
+      color: #000000;
+    }
+    ul {
+      padding-left: 22px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    code {
+      font-size: 13px;
+      background-color: #f3f3f3;
+      padding: 1px 4px;
+      border-radius: 3px;
+      word-break: break-word;
+    }
+    td code {
+      white-space: nowrap;
+      word-break: normal;
+    }
+    .summary {
+      background-color: #f5f8ff;
+      border: 1px solid #dbe5fb;
+      border-radius: 8px;
+      padding: 4px 18px 8px;
+      margin: 16px 0;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      margin: 12px 0;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid #e2e2e2;
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background-color: #f6f6f6;
+      color: #111111;
+    }
+    @media (max-width: 600px) {
+      .content_document {
+        padding: 16px;
+      }
+      .table-wrap {
+        overflow-x: visible;
+      }
+      thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+      }
+      table, tbody, tr, td {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+      }
+      tr {
+        border: 1px solid #e2e2e2;
+        border-radius: 6px;
+        margin-bottom: 10px;
+      }
+      td {
+        border: 0;
+        border-bottom: 1px solid #eeeeee;
+        padding: 6px 10px;
+      }
+      td:last-child {
+        border-bottom: 0;
+      }
+      td::before {
+        content: attr(data-label);
+        display: block;
+        font-size: 12px;
+        font-weight: 600;
+        color: #666666;
+        margin-bottom: 2px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="content_document">
+
+  <h1>Regulamin aplikacji NMP Notes</h1>
+  <p><strong>Data wejścia w&nbsp;życie:</strong> 10 grudnia 2026 r.</p>
+  <p><strong>Aplikacja:</strong> NMP Notes na Androida (nazwa pakietu: npm.noticer)</p>
+  <p><strong>Deweloper:</strong> Karol Adamski (zob. <a href="#contact">sekcja 14</a>)</p>
+  <hr />
+
+  <h2 id="general">1. Postanowienia ogólne</h2>
+  <p>
+    Niniejszy Regulamin określa zasady korzystania z&nbsp;aplikacji na Androida <strong>NMP Notes</strong> („Aplikacja”), której
+    dostawcą jest Karol Adamski („Deweloper”). Instalacja lub używanie Aplikacji oraz zaakceptowanie Regulaminu w&nbsp;Aplikacji
+    oznaczają zgodę Użytkownika na jego postanowienia. Kto ich nie akceptuje, powinien zrezygnować z&nbsp;korzystania z&nbsp;Aplikacji.
+  </p>
+  <p>
+    Aplikacja jest przeznaczona na urządzenia z&nbsp;Androidem w&nbsp;wersji wskazanej w&nbsp;jej opisie w&nbsp;Google Play. Niektóre funkcje
+    wymagają usług systemowych, na przykład usług Google Play i&nbsp;konta Google (kopia na Dysku Google) albo usługi rozpoznawania
+    mowy (dyktowanie).
+  </p>
+  <p>
+    Aplikacja nie jest skierowana do dzieci poniżej 13. roku życia. Osoby niepełnoletnie powinny z&nbsp;niej korzystać za wiedzą
+    i&nbsp;zgodą rodzica lub opiekuna.
+  </p>
+
+  <h2 id="definitions">2. Definicje</h2>
+  <ul>
+    <li><strong>Użytkownik</strong> – osoba korzystająca z&nbsp;Aplikacji.</li>
+    <li>
+      <strong>Dane</strong> – notatki, listy zadań, foldery, wydarzenia, przypomnienia oraz załączniki i&nbsp;media (obrazy, nagrania,
+      wideo, pliki PDF i&nbsp;inne pliki) dodane lub utworzone przez Użytkownika.
+    </li>
+    <li>
+      <strong>Kopia zapasowa</strong> – kopia Danych tworzona ręcznie przez Użytkownika: plik ZIP zapisany w&nbsp;wybranym przez niego
+      miejscu albo opcjonalna kopia na jego Dysku Google.
+    </li>
+  </ul>
+
+  <h2 id="features">3. Funkcje Aplikacji</h2>
+  <p>Aplikacja umożliwia Użytkownikowi w&nbsp;szczególności:</p>
+  <ul>
+    <li>tworzenie i&nbsp;edycję notatek tekstowych oraz list zadań, dodawanie załączników (zdjęć, nagrań głosowych, wideo i&nbsp;innych plików) oraz dyktowanie tekstu głosem;</li>
+    <li>porządkowanie notatek w&nbsp;folderach, wyszukiwanie ich oraz przenoszenie do kosza lub archiwum;</li>
+    <li>zarządzanie wydarzeniami, przypomnieniami i&nbsp;alarmami w&nbsp;kalendarzu Aplikacji oraz opcjonalny import wydarzeń z&nbsp;kalendarza telefonu i&nbsp;eksport wydarzeń do niego;</li>
+    <li>wyświetlanie na ekranie głównym widżetów notatki, listy zadań i&nbsp;kalendarza miesiąca;</li>
+    <li>otwieranie plików PDF i&nbsp;rysowanie po nich;</li>
+    <li>blokowanie wybranych notatek hasłem lub wzorem;</li>
+    <li>ręczne tworzenie i&nbsp;przywracanie Kopii zapasowych.</li>
+  </ul>
+  <p>Zakres funkcji może się zmieniać (zob. sekcja 10).</p>
+
+  <h2 id="local-operation">4. Działanie lokalne i&nbsp;kontrola nad Danymi</h2>
+  <p>
+    NMP Notes działa lokalnie na urządzeniu Użytkownika i&nbsp;nie wymaga konta w&nbsp;Aplikacji. Dane są przechowywane w&nbsp;prywatnej pamięci
+    Aplikacji na tym urządzeniu. Deweloper nie prowadzi serwera, który przechowywałby lub synchronizował te Dane, i&nbsp;nie ma do
+    nich dostępu. Aplikacja łączy się z&nbsp;internetem przy tworzeniu i&nbsp;przywracaniu kopii na Dysku Google, a&nbsp;dyktowanie może
+    korzystać z&nbsp;systemowej usługi rozpoznawania mowy. Szczegóły opisuje Polityka prywatności (zob. sekcja 13).
+  </p>
+  <p>
+    Użytkownik sam decyduje, kiedy i&nbsp;dokąd zapisze, wyśle lub udostępni swoje Dane, i&nbsp;odpowiada za te decyzje.
+  </p>
+
+  <h2 id="backups">5. Kopie zapasowe i&nbsp;usługi podmiotów trzecich</h2>
+  <p>
+    Aplikacja nie tworzy Kopii zapasowych automatycznie; Użytkownik tworzy je ręcznie i&nbsp;odpowiada za ich wykonanie, zabezpieczenie
+    i&nbsp;przechowywanie.
+  </p>
+  <p>
+    Kopię zapasową w&nbsp;postaci pliku ZIP Użytkownik zapisuje w&nbsp;miejscu wybranym w&nbsp;systemowym oknie wyboru pliku (pamięć telefonu,
+    karta SD albo aplikacja chmurowa widoczna w&nbsp;tym oknie, na przykład Dysk Google, OneDrive lub Dropbox). Plik ZIP można
+    zabezpieczyć hasłem. Opcjonalna kopia na Dysku Google trafia do ukrytego folderu Aplikacji na koncie Google Użytkownika
+    i&nbsp;nie jest chroniona hasłem.
+  </p>
+  <p>
+    <strong>Zastrzeżenie dotyczące podmiotów trzecich.</strong> Deweloper nie ma wpływu na usługi i&nbsp;aplikacje podmiotów trzecich,
+    z&nbsp;których Użytkownik korzysta razem z&nbsp;Aplikacją (w&nbsp;tym Dysk Google, inne usługi chmurowe i&nbsp;miejsca zapisu wybrane przez
+    Użytkownika, usługę rozpoznawania mowy i&nbsp;kalendarze w&nbsp;telefonie), i&nbsp;nie odpowiada za ich bezpieczeństwo, dostępność,
+    przesyłanie danych ani działanie. Korzystanie z&nbsp;nich podlega warunkom i&nbsp;politykom prywatności ich dostawców.
+  </p>
+  <p>
+    <strong>Ostrzeżenie.</strong> Przywrócenie Kopii zapasowej może zmienić lub zastąpić bieżące Dane w&nbsp;Aplikacji i&nbsp;może być
+    nieodwracalne. Przed przywróceniem Użytkownik powinien upewnić się, że wybiera właściwą kopię.
+  </p>
+
+  <h2 id="passwords">6. Hasła, szyfrowanie i&nbsp;brak odzyskiwania</h2>
+  <p>
+    Aplikacja umożliwia zablokowanie wybranych notatek hasłem lub wzorem. Zapisuje na urządzeniu jednokierunkowy skrót hasła lub
+    wzoru; samo hasło ani wzór nie są zapisywane, a&nbsp;Deweloper nie ma do nich dostępu. Blokada kontroluje dostęp do notatki
+    w&nbsp;Aplikacji; nie jest szyfrowaniem jej treści i&nbsp;nie gwarantuje poufności.
+  </p>
+  <p>
+    Aplikacja nie szyfruje domyślnie lokalnej bazy danych ani załączników. Szyfrowanie jest dostępne jako opcja dla pliku ZIP
+    z&nbsp;Kopią zapasową (szczegóły opisuje Polityka prywatności). Żaden sposób przechowywania danych nie jest całkowicie bezpieczny.
+  </p>
+  <p>
+    Aplikacja nie ma funkcji odzyskiwania haseł ani wzorów, a&nbsp;Deweloper ich nie zna i&nbsp;nie może ich zresetować. Po utracie hasła do
+    notatki dostęp do niej w&nbsp;Aplikacji może być trwale niemożliwy, a&nbsp;Kopii zapasowej zabezpieczonej hasłem nie można bez niego
+    przywrócić. Ustawienie hasła jest wyborem i&nbsp;odpowiedzialnością Użytkownika.
+  </p>
+
+  <h2 id="user-responsibility">7. Odpowiedzialność Użytkownika i&nbsp;treści</h2>
+  <p>
+    Użytkownik odpowiada za wszystkie notatki, teksty, media, załączniki i&nbsp;inne treści tworzone, przechowywane lub importowane
+    w&nbsp;Aplikacji, w&nbsp;tym za to, by nie naruszały one obowiązujących przepisów, praw autorskich ani praw osób trzecich. Deweloper
+    nie odpowiada za treści wprowadzane, przetwarzane lub przechowywane przez Użytkownika.
+  </p>
+  <p>
+    Użytkownik odpowiada także za zabezpieczenie swojego urządzenia, plików Kopii zapasowych i&nbsp;haseł oraz konta Google, jeśli
+    przechowuje na nim Kopie zapasowe. Ponieważ Dane nie są domyślnie szyfrowane (zob. sekcja 6), każdy, kto potrafi odblokować
+    urządzenie Użytkownika lub uzyska do niego pełny dostęp, może odczytać jego Dane.
+  </p>
+  <p>
+    Aplikacja nie jest przeznaczona do przechowywania informacji, których ujawnienie lub utrata mogłyby spowodować poważną
+    szkodę (na przykład danych kart płatniczych lub haseł do kont bankowych). Użytkownik przechowuje takie informacje na własną
+    odpowiedzialność.
+  </p>
+  <p>
+    Przypomnienia i&nbsp;alarmy zależą od systemu Android, ustawień urządzenia (w&nbsp;tym oszczędzania energii) i&nbsp;tego, czy urządzenie
+    jest włączone, więc mogą się opóźnić lub nie zostać wyświetlone. Nie należy polegać na Aplikacji jako jedynym sposobie
+    przypominania o&nbsp;sprawach pilnych, związanych z&nbsp;bezpieczeństwem lub zdrowiem.
+  </p>
+
+  <h2 id="liability">8. Wyłączenie gwarancji i&nbsp;ograniczenie odpowiedzialności</h2>
+  <p>
+    W&nbsp;maksymalnym zakresie dozwolonym przez obowiązujące prawo Aplikacja jest udostępniana bezpłatnie, w&nbsp;stanie, w&nbsp;jakim jest
+    („as is”), i&nbsp;w&nbsp;miarę dostępności („as available”), bez gwarancji jakiegokolwiek rodzaju, a&nbsp;Deweloper nie odpowiada za szkody
+    bezpośrednie, pośrednie, uboczne, szczególne ani następcze, utratę Danych, uszkodzenie załączników, utratę dostępu do
+    chronionych notatek lub Kopii zapasowych, utracone korzyści, awarię urządzenia ani za problemy wynikające z&nbsp;niezamierzonego
+    usunięcia Danych, utraty haseł, niewłaściwego użycia funkcji tworzenia i&nbsp;przywracania Kopii zapasowych, pominiętych lub
+    spóźnionych przypomnień oraz błędów dostawców usług przechowywania.
+  </p>
+  <p>
+    Deweloper nie odpowiada za skutki czynności, które Użytkownik wykonuje sam: usunięcia notatek, list, wydarzeń lub
+    załączników, opróżnienia kosza, wyczyszczenia pamięci Aplikacji, odinstalowania Aplikacji albo przywrócenia Kopii zapasowej.
+  </p>
+  <p>
+    Żadne postanowienie Regulaminu nie wyłącza ani nie ogranicza odpowiedzialności, której zgodnie z&nbsp;prawem nie można wyłączyć ani
+    ograniczyć, na przykład odpowiedzialności za szkodę wyrządzoną umyślnie, za rażące niedbalstwo lub za szkodę na osobie, ani
+    praw przysługujących Użytkownikowi ustawowo jako konsumentowi.
+  </p>
+
+  <h2 id="intellectual-property">9. Własność intelektualna i&nbsp;licencja</h2>
+  <p>
+    Aplikacja, w&nbsp;tym jej wygląd, interfejs i&nbsp;kod źródłowy, jest chroniona prawem autorskim i&nbsp;pozostaje własnością Dewelopera.
+    Deweloper udziela Użytkownikowi niewyłącznej, nieprzenoszalnej licencji na korzystanie z&nbsp;Aplikacji na własnych urządzeniach,
+    do własnego użytku. Poza zakresem dozwolonym przez prawo zabronione jest kopiowanie, modyfikowanie, rozpowszechnianie,
+    dekompilowanie i&nbsp;inżynieria wsteczna Aplikacji. Elementy pochodzące od podmiotów trzecich podlegają własnym licencjom.
+  </p>
+  <p>
+    Treści tworzone przez Użytkownika pozostają jego własnością, a&nbsp;Deweloper nie uzyskuje do nich praw.
+  </p>
+
+  <h2 id="changes">10. Zmiany Regulaminu i&nbsp;Aplikacji</h2>
+  <p>
+    Deweloper może zmieniać Regulamin z&nbsp;ważnych powodów, na przykład z&nbsp;powodu zmiany przepisów, nowych lub zmienionych funkcji
+    Aplikacji albo względów technicznych i&nbsp;bezpieczeństwa. Aktualny tekst jest dostępny w&nbsp;Aplikacji, z&nbsp;datą wejścia w&nbsp;życie
+    na górze strony, a&nbsp;Aplikacja może poprosić Użytkownika o&nbsp;zaakceptowanie zmienionego Regulaminu. Użytkownik, który nie
+    akceptuje zmian, może przestać korzystać z&nbsp;Aplikacji i&nbsp;ją odinstalować; dalsze korzystanie z&nbsp;Aplikacji po dacie wejścia
+    zmian w&nbsp;życie oznacza ich akceptację.
+  </p>
+  <p>
+    Deweloper może też zmieniać funkcje Aplikacji oraz zawiesić lub zakończyć jej rozwijanie i&nbsp;udostępnianie, z&nbsp;zastrzeżeniem
+    praw przysługujących Użytkownikowi z&nbsp;mocy prawa. Dlatego Użytkownik powinien regularnie tworzyć Kopie zapasowe swoich Danych
+    (zob. sekcja 5).
+  </p>
+
+  <h2 id="termination">11. Zakończenie korzystania z&nbsp;Aplikacji</h2>
+  <p>
+    Użytkownik może w&nbsp;każdej chwili zakończyć korzystanie z&nbsp;Aplikacji, odinstalowując ją. Odinstalowanie Aplikacji lub
+    wyczyszczenie jej pamięci w&nbsp;ustawieniach Androida usuwa Dane przechowywane przez Aplikację na telefonie, ale nie usuwa plików
+    Kopii zapasowych zapisanych w&nbsp;innych miejscach (pamięć telefonu, karta SD, chmura), kopii na Dysku Google, plików udostępnionych
+    lub zapisanych w&nbsp;innych aplikacjach ani wydarzeń wyeksportowanych do kalendarza telefonu. Jeśli nie są już potrzebne,
+    Użytkownik usuwa je samodzielnie.
+  </p>
+
+  <h2 id="governing-law">12. Prawo właściwe i&nbsp;postanowienia końcowe</h2>
+  <p>
+    Regulamin oraz wszelkie spory z&nbsp;niego wynikające podlegają prawu polskiemu, a&nbsp;rozstrzyga je właściwy sąd powszechny w&nbsp;Polsce.
+    Nie pozbawia to Użytkownika będącego konsumentem ochrony przyznanej przez bezwzględnie obowiązujące przepisy prawa kraju,
+    w&nbsp;którym mieszka, ani prawa do wszczęcia postępowania przed sądami tego kraju.
+  </p>
+  <p>
+    Jeżeli jakiekolwiek postanowienie Regulaminu okaże się nieważne lub nieskuteczne, pozostałe postanowienia zachowują moc.
+  </p>
+
+  <h2 id="privacy">13. Polityka prywatności</h2>
+  <p>
+    Zasady przetwarzania informacji opisuje Polityka prywatności NMP Notes, odrębny dokument, który uzupełnia Regulamin i&nbsp;go nie
+    zastępuje.
+  </p>
+
+  <h2 id="contact">14. Kontakt i&nbsp;reklamacje</h2>
+  <p>
+    Pytania dotyczące Regulaminu, zgłoszenia problemów i&nbsp;reklamacje można kierować do Dewelopera:
+  </p>
+  <p>
+    <strong>Karol Adamski</strong><br />
+    ul. Pułaskiego 7/2<br />
+    87-100 Toruń<br />
+    Polska<br />
+    E-mail:
+    <a href="mailto:npm.providence.office@gmail.com">
+      npm.providence.office@gmail.com
+    </a>
+  </p>
+  <p>
+    Zgłoszenie powinno zawierać opis problemu oraz, jeśli to możliwe, model urządzenia i&nbsp;wersję Androida. Deweloper rozpatruje
+    zgłoszenia i&nbsp;odpowiada na nie w&nbsp;rozsądnym terminie.
+  </p>
+
+</div>
+
+</body>
+</html>
